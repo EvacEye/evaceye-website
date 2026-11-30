@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Scroll-Reveal für Karten und Sektionsinhalte ---------- */
   const revealTargets = document.querySelectorAll(
-    '.problem-card, .feature-row, .pipeline-step, .spec-card, .team-card, .callout, .room-detail-card, .safety-card, .feature-card, .sensor-card, .sponsor-card, .demo-steps li, .stat, .figure, .usecase, .messe-photo'
+    '.problem-card, .feature-row, .pipeline-step, .spec-card, .team-card, .callout, .room-detail-card, .safety-card, .feature-card, .sensor-card, .sponsor-card, .demo-steps li, .stat, .figure, .usecase'
   );
   revealTargets.forEach((el) => el.classList.add('reveal'));
 
