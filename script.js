@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Scroll-Reveal für Karten und Sektionsinhalte ---------- */
   const revealTargets = document.querySelectorAll(
-    '.problem-card, .feature-row, .pipeline-step, .spec-card, .team-card, .callout, .room-detail-card, .safety-card, .feature-card, .sensor-card, .sponsor-card, .demo-steps li, .stat, .figure, .usecase'
+    '.problem-card, .feature-row, .pipeline-step, .spec-card, .team-card, .callout, .room-detail-card, .safety-card, .feature-card, .sensor-card, .sponsor-card, .demo-steps li, .stat, .figure, .usecase, .messe-photo'
   );
   revealTargets.forEach((el) => el.classList.add('reveal'));
 
@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
      Versand läuft deshalb über Formspree (https://formspree.io) —
      das Formular wird per fetch() im Hintergrund an Formspree
      gesendet, Formspree leitet die Nachricht dann automatisch als
-     E-Mail an evaceye@hs-schmalkalden.de weiter. Der Besucher merkt
+     E-Mail an info.evaceye@gmail.com weiter. Der Besucher merkt
      davon nichts außer der Bestätigung auf der Seite.
   ---------------------------------------------------------------- */
   const kontaktForm = document.getElementById('kontaktForm');
@@ -217,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       } catch (error) {
         formNote.style.color = '#c0392b';
-        formNote.textContent = 'Senden hat nicht funktioniert. Bitte versuche es erneut oder schreibe direkt an evaceye@hs-schmalkalden.de.';
+        formNote.textContent = 'Senden hat nicht funktioniert. Bitte versuche es erneut oder schreibe direkt an info.evaceye@gmail.com.';
       } finally {
         formSubmitBtn.disabled = false;
         formSubmitBtn.textContent = 'Nachricht senden';
